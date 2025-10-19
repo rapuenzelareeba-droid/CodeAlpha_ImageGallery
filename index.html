@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=devicewidth, initial scale=1.0">
+    <title>Image Gallery </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>My Image Gallery </h1>
+    </header>
+
+    <!-- Filter / Categories -->
+    <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="nature">Nature</button>
+        <button data-filter="city">City</button>
+        <button data-filter="people">People</button>
+        <button data-filter="bw">Black & White</button>
+        <button data-filter="colorful">Colorful</button>
+    </div>
+
+    <!-- Gallery Grid (Masonry) -->
+    <div class="gallery masonry">
+        <div class="gallery-item" data-category="nature colorful">
+            <img data-src="./asset/nature.400x300.webp" alt="Nature 1" class="lazy">
+        </div>
+        <div class="gallery-item" data-category="city colorful">
+            <img data-src="./asset/city.images.jfif" alt="City 1" class="lazy">
+        </div>
+        <div class="gallery-item" data-category="people bw">
+            <img data-src="./asset/peopleimg.jpg" alt="People 1" class="lazy">
+        </div>
+        <div class="gallery-item" data-category="nature bw">
+            <img data-src="./asset/Natureclose-up.webp" alt="Nature 2" class="lazy">
+        </div>
+        <div class="gallery-item" data-category="city colorful">
+            <img data-src="./asset/Cityskyline.jfif " alt="City 2" class="lazy">
+        </div>
+        <div class="gallery-item" data-category="people colorful">
+            <img data-src="./asset/people-training-400x300.avif" alt="People 2" class="lazy">
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-img" src="" alt="">
+        <div class="nav prev">&lsaquo;</div>
+        <div class="nav next">&rsaquo;</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
